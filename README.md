@@ -10,6 +10,14 @@
 
 ---
 
+## Preview
+
+[![Aditi 3D Ribbon Portfolio Preview](assets/portfolio-preview.png)](assets/portfolio-promo.mp4)
+
+> **[Watch the 30s 1080p promo video →](assets/portfolio-promo.mp4)** (`1920×1080`, beat-synced with title cards & SFX)
+
+---
+
 ## Features
 
 - **22-Row CSS 3D Ribbon:** Pure CSS 3D cylindrical ring (`perspective: 1800px`, `backface-visibility: visible`) with depth shading—no WebGL or 3D libraries.
