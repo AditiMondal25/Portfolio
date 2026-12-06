@@ -12,9 +12,9 @@
 
 ## Preview
 
-[![Aditi 3D Ribbon Portfolio Preview](assets/portfolio-preview.png)](assets/portfolio-promo.mp4)
+[![Aditi 3D Ribbon Portfolio Preview](assets/portfolio-preview.gif)](assets/portfolio-promo.mp4)
 
-> **[Watch the 30s 1080p promo video →](assets/portfolio-promo.mp4)** (`1920×1080`, beat-synced with title cards & SFX)
+> **[Watch the full 30s 1080p promo video with audio →](assets/portfolio-promo.mp4)**
 
 ---
 
