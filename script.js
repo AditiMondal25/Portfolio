@@ -25,20 +25,22 @@
   ];
 
   const PROJECTS = [
-    { num: '01', id: 'zenwood', title: 'Zenwood', desc: 'A keyboard portfolio you can click through, key by key.', url: '#zenwood' },
-    { num: '02', id: 'the-depot', title: 'The depot', desc: 'A claw that lifts a shipping container and unpacks my work.', url: '#the-depot' },
-    { num: '03', id: 'the-shredder', title: 'The shredder', desc: 'Type a boring idea and watch it get shredded.', url: '#the-shredder' },
-    { num: '04', id: 'look-closer', title: 'Look closer', desc: 'A magnifying glass with four hidden secrets.', url: '#look-closer' },
-    { num: '05', id: 'garden-keys', title: 'Garden keys', desc: 'A turf keyboard where flowers grow on every key.', url: '#garden-keys' },
-    { num: '06', id: 'key-ball', title: 'Key ball', desc: 'A ball of keycaps that spells PORTFOLIO.', url: '#key-ball' },
-    { num: '07', id: 'paper-gun', title: 'Paper gun', desc: 'Hold the trigger and my work sprays out like money.', url: '#paper-gun' },
-    { num: '08', id: 'the-tape', title: 'The tape', desc: 'A neon roll of tape you can drag anywhere.', url: '#the-tape' },
-    { num: '09', id: 'the-clock', title: 'The clock', desc: 'A clock that spells PORTFOLIO. Every hour is a project.', url: '#the-clock' },
-    { num: '10', id: 'slot-machine', title: 'Slot machine', desc: 'Drag the lever down and the reels spell out one of my projects.', url: '#slot-machine' },
-    { num: '11', id: 'toast-bar', title: 'Toast bar', desc: 'Butter the toast, then drag on toppings. Every topping is a project.', url: '#toast-bar' },
-    { num: '12', id: 'box-of-bold-ideas', title: 'Box of bold ideas', desc: 'Every box in the pile holds a piece of my work.', url: '#box-of-bold-ideas' },
-    { num: '13', id: '12-doors', title: '12 doors', desc: 'Every door on my calendar hides a piece of my work.', url: '#12-doors' },
-    { num: '14', id: 'flip-calendar', title: 'Flip calendar', desc: 'A flip calendar portfolio, 2026 edition.', url: '#flip-calendar' },
+    { num: '01', id: 'funnelscope', title: 'FunnelScope', desc: 'Browser-local SQLite WASM funnel analytics & drop-off diagnostics.', url: 'https://funnelscope-flame.vercel.app' },
+    { num: '02', id: 'zenwood', title: 'Zenwood', desc: 'A keyboard portfolio you can click through, key by key.', url: '#zenwood' },
+    { num: '03', id: 'the-depot', title: 'The depot', desc: 'A claw that lifts a shipping container and unpacks my work.', url: '#the-depot' },
+    { num: '04', id: 'the-shredder', title: 'The shredder', desc: 'Type a boring idea and watch it get shredded.', url: '#the-shredder' },
+    { num: '05', id: 'look-closer', title: 'Look closer', desc: 'A magnifying glass with four hidden secrets.', url: '#look-closer' },
+    { num: '06', id: 'garden-keys', title: 'Garden keys', desc: 'A turf keyboard where flowers grow on every key.', url: '#garden-keys' },
+    { num: '07', id: 'key-ball', title: 'Key ball', desc: 'A ball of keycaps that spells PORTFOLIO.', url: '#key-ball' },
+    { num: '08', id: 'paper-gun', title: 'Paper gun', desc: 'Hold the trigger and my work sprays out like money.', url: '#paper-gun' },
+    { num: '09', id: 'the-tape', title: 'The tape', desc: 'A neon roll of tape you can drag anywhere.', url: '#the-tape' },
+    { num: '10', id: 'the-clock', title: 'The clock', desc: 'A clock that spells PORTFOLIO. Every hour is a project.', url: '#the-clock' },
+    { num: '11', id: 'slot-machine', title: 'Slot machine', desc: 'Drag the lever down and the reels spell out one of my projects.', url: '#slot-machine' },
+    { num: '12', id: 'toast-bar', title: 'Toast bar', desc: 'Butter the toast, then drag on toppings. Every topping is a project.', url: '#toast-bar' },
+    { num: '13', id: 'box-of-bold-ideas', title: 'Box of bold ideas', desc: 'Every box in the pile holds a piece of my work.', url: '#box-of-bold-ideas' },
+    { num: '14', id: '12-doors', title: '12 doors', desc: 'Every door on my calendar hides a piece of my work.', url: '#12-doors' },
+    { num: '15', id: 'flip-calendar', title: 'Flip calendar', desc: 'A flip calendar portfolio, 2026 edition.', url: '#flip-calendar' },
+    { num: '16', id: '3d-ribbon-portfolio', title: '3D Ribbon Portfolio', desc: 'This site — a 22-row pure CSS 3D ribbon with zero WebGL.', url: 'https://github.com/AditiMondal25/Portfolio' },
   ];
 
   const INFO_ITEMS = {
@@ -87,62 +89,62 @@
     },
   };
 
-  // 22 rows mixing wide and half-tile pairs across all 14 projects + info cards
+  // 22 rows mixing wide and half-tile pairs across all 16 projects + info cards
   const ROW_SPECS = [
-    [{ item: PROJECTS[0], style: 'type-stack', word: 'ZENWOOD', dot: '#3fd13f' }],
+    [{ item: PROJECTS[0], style: 'type-stack', word: 'FUNNELSCOPE', dot: '#3fd13f' }],
     [
-      { item: PROJECTS[1], style: 'event-poster', bg: '#ff6a1f', top: 'BUILD 02 · CONTAINER', lines: ['THE DEPOT', 'UNPACKING', 'BOLD WORK', 'BY HAND'] },
+      { item: PROJECTS[2], style: 'event-poster', bg: '#ff6a1f', top: 'BUILD 03 · CONTAINER', lines: ['THE DEPOT', 'UNPACKING', 'BOLD WORK', 'BY HAND'] },
       { item: INFO_ITEMS.stats50, style: 'big-number', bg: '#2d5bff', num: '50', label: 'APPS BUILT' },
     ],
-    [{ item: PROJECTS[2], style: 'sticker-pattern', pill: 'THE SHREDDER' }],
+    [{ item: PROJECTS[3], style: 'sticker-pattern', pill: 'THE SHREDDER' }],
     [
-      { item: PROJECTS[3], style: 'serif-card', bg: '#ff8fc8', label: 'BUILD 04', serif: 'Look closer' },
-      { item: PROJECTS[4], style: 'brand-block', bg: '#2f8f4e', word: 'GARDEN', label: 'BUILD 05', serif: 'turf keys' },
+      { item: PROJECTS[4], style: 'serif-card', bg: '#ff8fc8', label: 'BUILD 05', serif: 'Look closer' },
+      { item: PROJECTS[5], style: 'brand-block', bg: '#2f8f4e', word: 'GARDEN', label: 'BUILD 06', serif: 'turf keys' },
     ],
-    [{ item: PROJECTS[5], style: 'flame-bars', top: 'BUILD 06 · SPHERE', word: 'KEY BALL' }],
+    [{ item: PROJECTS[6], style: 'flame-bars', top: 'BUILD 07 · SPHERE', word: 'KEY BALL' }],
     [
       { item: INFO_ITEMS.about, style: 'serif-card', bg: '#f4ecdc', label: 'VIBE CODER', serif: "Hi, I'm Aditi" },
-      { item: PROJECTS[6], style: 'type-stack', word: 'PAPERGUN', dot: '#ffe23a' },
+      { item: PROJECTS[7], style: 'type-stack', word: 'PAPERGUN', dot: '#ffe23a' },
     ],
-    [{ item: PROJECTS[7], style: 'event-poster', bg: '#2d5bff', top: 'BUILD 08 · NEON', lines: ['THE TAPE', 'DRAG ANY', 'WHERE ON', 'SCREEN'] }],
+    [{ item: PROJECTS[8], style: 'event-poster', bg: '#2d5bff', top: 'BUILD 09 · NEON', lines: ['THE TAPE', 'DRAG ANY', 'WHERE ON', 'SCREEN'] }],
     [
-      { item: PROJECTS[8], style: 'ticket', title: 'THE CLOCK', code: 'Nº 009' },
+      { item: PROJECTS[9], style: 'ticket', title: 'THE CLOCK', code: 'Nº 010' },
       { item: INFO_ITEMS.stats30, style: 'big-number', bg: '#ff3b1f', num: '30', label: 'BRANDS TRUSTED' },
     ],
-    [{ item: PROJECTS[9], style: 'brand-block', bg: '#ff3b1f', word: 'SLOTS', label: 'BUILD 10', serif: 'pull the lever' }],
+    [{ item: PROJECTS[10], style: 'brand-block', bg: '#ff3b1f', word: 'SLOTS', label: 'BUILD 11', serif: 'pull the lever' }],
     [
-      { item: PROJECTS[10], style: 'serif-card', bg: '#ffe23a', label: 'BUILD 11', serif: 'Toast bar' },
+      { item: PROJECTS[11], style: 'serif-card', bg: '#ffe23a', label: 'BUILD 12', serif: 'Toast bar' },
       { item: INFO_ITEMS.process, style: 'event-poster', bg: '#3fd13f', top: 'WORKFLOW', lines: ['TALK', 'SKETCH', 'BUILD', 'POLISH'] },
     ],
-    [{ item: PROJECTS[11], style: 'type-stack', word: 'BOLD BOX', dot: '#ff3b1f' }],
+    [{ item: PROJECTS[12], style: 'type-stack', word: 'BOLD BOX', dot: '#ff3b1f' }],
     [
-      { item: PROJECTS[12], style: 'sticker-pattern', pill: '12 DOORS' },
+      { item: PROJECTS[13], style: 'sticker-pattern', pill: '12 DOORS' },
       { item: INFO_ITEMS.skills, style: 'skill-tags', tags: SKILLS },
     ],
-    [{ item: PROJECTS[13], style: 'flame-bars', top: 'BUILD 14 · 2026', word: 'CALENDAR' }],
+    [{ item: PROJECTS[14], style: 'flame-bars', top: 'BUILD 15 · 2026', word: 'CALENDAR' }],
     [
       { item: INFO_ITEMS.contact, style: 'ticket', title: 'NEXT BUILD?', code: 'EMAIL' },
-      { item: PROJECTS[0], style: 'brand-block', bg: '#0d0d0d', word: 'ZENWOOD', label: 'KEY BY KEY', serif: 'build 01' },
+      { item: PROJECTS[1], style: 'brand-block', bg: '#0d0d0d', word: 'ZENWOOD', label: 'KEY BY KEY', serif: 'build 02' },
     ],
-    [{ item: PROJECTS[2], style: 'event-poster', bg: '#ff3b1f', top: 'BUILD 03 · INTERACTIVE', lines: ['SHRED', 'BORING', 'IDEAS', 'TODAY'] }],
+    [{ item: PROJECTS[3], style: 'event-poster', bg: '#ff3b1f', top: 'BUILD 04 · INTERACTIVE', lines: ['SHRED', 'BORING', 'IDEAS', 'TODAY'] }],
     [
-      { item: PROJECTS[4], style: 'serif-card', bg: '#3fd13f', label: 'TURF KEYS', serif: 'Garden keys' },
-      { item: PROJECTS[6], style: 'sticker-pattern', pill: 'PAPER GUN' },
+      { item: PROJECTS[5], style: 'serif-card', bg: '#3fd13f', label: 'TURF KEYS', serif: 'Garden keys' },
+      { item: PROJECTS[7], style: 'sticker-pattern', pill: 'PAPER GUN' },
     ],
-    [{ item: PROJECTS[7], style: 'type-stack', word: 'THE TAPE', dot: '#ff8fc8' }],
+    [{ item: PROJECTS[8], style: 'type-stack', word: 'THE TAPE', dot: '#ff8fc8' }],
     [
-      { item: PROJECTS[8], style: 'flame-bars', top: 'EVERY HOUR', word: 'CLOCK' },
-      { item: PROJECTS[9], style: 'ticket', title: 'SLOT REELS', code: 'Nº 010' },
+      { item: PROJECTS[9], style: 'flame-bars', top: 'EVERY HOUR', word: 'CLOCK' },
+      { item: PROJECTS[15], style: 'ticket', title: '3D RIBBON', code: 'Nº 016' },
     ],
-    [{ item: PROJECTS[10], style: 'brand-block', bg: '#ff6a1f', word: 'TOASTBAR', label: 'BUILD 11', serif: 'butter & jam' }],
+    [{ item: PROJECTS[11], style: 'brand-block', bg: '#ff6a1f', word: 'TOASTBAR', label: 'BUILD 12', serif: 'butter & jam' }],
     [
-      { item: PROJECTS[11], style: 'serif-card', bg: '#ff8fc8', label: 'BUILD 12', serif: 'Bold ideas' },
-      { item: PROJECTS[1], style: 'type-stack', word: 'THE DEPOT', dot: '#2d5bff' },
+      { item: PROJECTS[12], style: 'serif-card', bg: '#ff8fc8', label: 'BUILD 13', serif: 'Bold ideas' },
+      { item: PROJECTS[2], style: 'type-stack', word: 'THE DEPOT', dot: '#2d5bff' },
     ],
     [{ item: INFO_ITEMS.skills, style: 'skill-tags', tags: SKILLS }],
     [
-      { item: PROJECTS[12], style: 'event-poster', bg: '#2f8f4e', top: 'CALENDAR', lines: ['TWELVE', 'DOORS', 'OPEN', 'NOW'] },
-      { item: PROJECTS[13], style: 'ticket', title: 'FLIP 2026', code: 'Nº 014' },
+      { item: PROJECTS[13], style: 'event-poster', bg: '#2f8f4e', top: 'CALENDAR', lines: ['TWELVE', 'DOORS', 'OPEN', 'NOW'] },
+      { item: PROJECTS[14], style: 'ticket', title: 'FLIP 2026', code: 'Nº 015' },
     ],
   ];
 
@@ -192,10 +194,11 @@
 
   // Populate Work dialog & About skills
   PROJECTS.forEach((p) => {
+    const isExt = p.url.startsWith('http');
     const li = document.createElement('li');
     li.className = 'work-item';
     li.innerHTML = `
-      <a href="${p.url}">
+      <a href="${p.url}"${isExt ? ' target="_blank" rel="noopener"' : ''}>
         <span class="work-num">${p.num}</span>
         <span>
           <span class="work-name">${p.title}</span>
@@ -649,6 +652,13 @@
         passingNum.textContent = bestProject.num;
         passingTitleText.textContent = bestProject.title;
         passingTitle.href = bestProject.url;
+        if (bestProject.url.startsWith('http')) {
+          passingTitle.target = '_blank';
+          passingTitle.rel = 'noopener';
+        } else {
+          passingTitle.removeAttribute('target');
+          passingTitle.removeAttribute('rel');
+        }
         passingDesc.textContent = bestProject.desc;
         passingMeta.classList.remove('is-swapping');
       }, 110);
@@ -707,7 +717,11 @@
 
   function activateTile(tile, meta) {
     if (meta.kind === 'project' && meta.url) {
-      window.location.hash = meta.url.replace(/^#/, '');
+      if (meta.url.startsWith('http')) {
+        window.open(meta.url, '_blank', 'noopener');
+      } else {
+        window.location.hash = meta.url.replace(/^#/, '');
+      }
     } else if (meta.kind === 'contact') {
       window.location.href = `mailto:${EMAIL}`;
     } else {
@@ -724,6 +738,13 @@
     if (meta.kind === 'project') {
       tileDialogAction.textContent = 'Open the build ↗';
       tileDialogAction.href = meta.url;
+      if (meta.url.startsWith('http')) {
+        tileDialogAction.target = '_blank';
+        tileDialogAction.rel = 'noopener';
+      } else {
+        tileDialogAction.removeAttribute('target');
+        tileDialogAction.removeAttribute('rel');
+      }
       tileDialogAction.onclick = () => closeModal(tileDialog);
     } else if (meta.kind === 'contact') {
       tileDialogAction.textContent = 'Email Aditi ↗';
